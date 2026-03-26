@@ -34,5 +34,3 @@ Sistema integral de control de acceso y registro de asistencias desarrollado baj
 4. Ejecutar el servidor: `python servidor.py`
 5. Acceder al dashboard desde un navegador web mediante `http://<IP_LOCAL>:5050`
 
----
-*Desarrollado por Ing. Fabian Rivas - 2026*
